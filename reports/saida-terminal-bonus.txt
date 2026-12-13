@@ -1,0 +1,308 @@
+
+         /\      Grafana   /‾‾/  
+    /\  /  \     |\  __   /  /   
+   /  \/    \    | |/ /  /   ‾‾\ 
+  /          \   |   (  |  (‾)  |
+ / __________ \  |_|\_\  \_____/ 
+
+
+     execution: local
+        script: tests/k6/test-bonus-slo.js
+ web dashboard: http://127.0.0.1:5665
+        output: -
+
+     scenarios: (100.00%) 1 scenario, 99 max VUs, 1m30s max duration (incl. graceful stop):
+              * carga_bonus: 15.00 iterations/s for 1m0s (maxVUs: 60-99, gracefulStop: 30s)
+
+
+running (0m01.0s), 12/60 VUs, 0 complete and 0 interrupted iterations
+carga_bonus   [   1% ] 12/60 VUs  0m00.8s/1m0s  15.00 iters/s
+
+running (0m02.0s), 23/60 VUs, 4 complete and 0 interrupted iterations
+carga_bonus   [   3% ] 23/60 VUs  0m01.8s/1m0s  15.00 iters/s
+
+running (0m03.0s), 34/60 VUs, 8 complete and 0 interrupted iterations
+carga_bonus   [   5% ] 34/60 VUs  0m02.8s/1m0s  15.00 iters/s
+
+running (0m04.0s), 46/60 VUs, 11 complete and 0 interrupted iterations
+carga_bonus   [   6% ] 46/60 VUs  0m03.8s/1m0s  15.00 iters/s
+
+running (0m05.0s), 53/60 VUs, 19 complete and 0 interrupted iterations
+carga_bonus   [   8% ] 53/60 VUs  0m04.8s/1m0s  15.00 iters/s
+
+running (0m06.0s), 44/60 VUs, 43 complete and 0 interrupted iterations
+carga_bonus   [  10% ] 44/60 VUs  0m05.8s/1m0s  15.00 iters/s
+
+running (0m07.0s), 44/60 VUs, 58 complete and 0 interrupted iterations
+carga_bonus   [  11% ] 44/60 VUs  0m06.8s/1m0s  15.00 iters/s
+
+running (0m08.0s), 44/60 VUs, 73 complete and 0 interrupted iterations
+carga_bonus   [  13% ] 44/60 VUs  0m07.8s/1m0s  15.00 iters/s
+
+running (0m09.0s), 59/60 VUs, 73 complete and 0 interrupted iterations
+carga_bonus   [  15% ] 59/60 VUs  0m08.8s/1m0s  15.00 iters/s
+
+running (0m10.0s), 54/62 VUs, 91 complete and 0 interrupted iterations
+carga_bonus   [  16% ] 54/62 VUs  0m09.8s/1m0s  15.00 iters/s
+
+running (0m11.0s), 45/62 VUs, 115 complete and 0 interrupted iterations
+carga_bonus   [  18% ] 45/62 VUs  0m10.8s/1m0s  15.00 iters/s
+
+running (0m12.0s), 49/62 VUs, 126 complete and 0 interrupted iterations
+carga_bonus   [  20% ] 49/62 VUs  0m11.8s/1m0s  15.00 iters/s
+
+running (0m13.0s), 47/62 VUs, 143 complete and 0 interrupted iterations
+carga_bonus   [  21% ] 47/62 VUs  0m12.8s/1m0s  15.00 iters/s
+
+running (0m14.0s), 62/62 VUs, 143 complete and 0 interrupted iterations
+carga_bonus   [  23% ] 62/62 VUs  0m13.8s/1m0s  15.00 iters/s
+
+running (0m15.0s), 54/64 VUs, 164 complete and 0 interrupted iterations
+carga_bonus   [  25% ] 54/64 VUs  0m14.8s/1m0s  15.00 iters/s
+
+running (0m16.0s), 49/64 VUs, 184 complete and 0 interrupted iterations
+carga_bonus   [  26% ] 49/64 VUs  0m15.8s/1m0s  15.00 iters/s
+
+running (0m17.0s), 54/64 VUs, 194 complete and 0 interrupted iterations
+carga_bonus   [  28% ] 54/64 VUs  0m16.8s/1m0s  15.00 iters/s
+
+running (0m18.0s), 49/64 VUs, 214 complete and 0 interrupted iterations
+carga_bonus   [  30% ] 49/64 VUs  0m17.8s/1m0s  15.00 iters/s
+
+running (0m19.0s), 64/64 VUs, 214 complete and 0 interrupted iterations
+carga_bonus   [  31% ] 64/64 VUs  0m18.8s/1m0s  15.00 iters/s
+
+running (0m20.0s), 53/65 VUs, 239 complete and 0 interrupted iterations
+carga_bonus   [  33% ] 53/65 VUs  0m19.8s/1m0s  15.00 iters/s
+
+running (0m21.0s), 54/65 VUs, 253 complete and 0 interrupted iterations
+carga_bonus   [  35% ] 54/65 VUs  0m20.8s/1m0s  15.00 iters/s
+
+running (0m22.0s), 60/65 VUs, 262 complete and 0 interrupted iterations
+carga_bonus   [  36% ] 60/65 VUs  0m21.8s/1m0s  15.00 iters/s
+
+running (0m23.0s), 52/65 VUs, 285 complete and 0 interrupted iterations
+carga_bonus   [  38% ] 52/65 VUs  0m22.8s/1m0s  15.00 iters/s
+
+running (0m24.0s), 65/65 VUs, 287 complete and 0 interrupted iterations
+carga_bonus   [  40% ] 65/65 VUs  0m23.8s/1m0s  15.00 iters/s
+
+running (0m25.0s), 53/65 VUs, 314 complete and 0 interrupted iterations
+carga_bonus   [  41% ] 53/65 VUs  0m24.8s/1m0s  15.00 iters/s
+
+running (0m26.0s), 57/65 VUs, 325 complete and 0 interrupted iterations
+carga_bonus   [  43% ] 57/65 VUs  0m25.8s/1m0s  15.00 iters/s
+
+running (0m27.0s), 60/65 VUs, 337 complete and 0 interrupted iterations
+carga_bonus   [  45% ] 60/65 VUs  0m26.8s/1m0s  15.00 iters/s
+
+running (0m28.0s), 52/65 VUs, 360 complete and 0 interrupted iterations
+carga_bonus   [  46% ] 52/65 VUs  0m27.8s/1m0s  15.00 iters/s
+
+running (0m29.0s), 65/65 VUs, 362 complete and 0 interrupted iterations
+carga_bonus   [  48% ] 65/65 VUs  0m28.8s/1m0s  15.00 iters/s
+
+running (0m30.0s), 52/65 VUs, 390 complete and 0 interrupted iterations
+carga_bonus   [  50% ] 52/65 VUs  0m29.8s/1m0s  15.00 iters/s
+
+running (0m31.0s), 59/65 VUs, 398 complete and 0 interrupted iterations
+carga_bonus   [  51% ] 59/65 VUs  0m30.8s/1m0s  15.00 iters/s
+
+running (0m32.0s), 58/65 VUs, 414 complete and 0 interrupted iterations
+carga_bonus   [  53% ] 58/65 VUs  0m31.8s/1m0s  15.00 iters/s
+
+running (0m33.0s), 53/65 VUs, 434 complete and 0 interrupted iterations
+carga_bonus   [  55% ] 53/65 VUs  0m32.8s/1m0s  15.00 iters/s
+
+running (0m34.0s), 64/65 VUs, 438 complete and 0 interrupted iterations
+carga_bonus   [  56% ] 64/65 VUs  0m33.8s/1m0s  15.00 iters/s
+
+running (0m35.0s), 52/65 VUs, 465 complete and 0 interrupted iterations
+carga_bonus   [  58% ] 52/65 VUs  0m34.8s/1m0s  15.00 iters/s
+
+running (0m36.0s), 61/65 VUs, 471 complete and 0 interrupted iterations
+carga_bonus   [  60% ] 61/65 VUs  0m35.8s/1m0s  15.00 iters/s
+
+running (0m37.0s), 57/65 VUs, 490 complete and 0 interrupted iterations
+carga_bonus   [  61% ] 57/65 VUs  0m36.8s/1m0s  15.00 iters/s
+
+running (0m38.0s), 54/65 VUs, 508 complete and 0 interrupted iterations
+carga_bonus   [  63% ] 54/65 VUs  0m37.8s/1m0s  15.00 iters/s
+
+running (0m39.0s), 63/65 VUs, 514 complete and 0 interrupted iterations
+carga_bonus   [  65% ] 63/65 VUs  0m38.8s/1m0s  15.00 iters/s
+
+running (0m40.0s), 52/65 VUs, 540 complete and 0 interrupted iterations
+carga_bonus   [  66% ] 52/65 VUs  0m39.8s/1m0s  15.00 iters/s
+
+running (0m41.0s), 63/65 VUs, 544 complete and 0 interrupted iterations
+carga_bonus   [  68% ] 63/65 VUs  0m40.8s/1m0s  15.00 iters/s
+
+running (0m42.0s), 55/65 VUs, 567 complete and 0 interrupted iterations
+carga_bonus   [  70% ] 55/65 VUs  0m41.8s/1m0s  15.00 iters/s
+
+running (0m43.0s), 56/65 VUs, 581 complete and 0 interrupted iterations
+carga_bonus   [  71% ] 56/65 VUs  0m42.8s/1m0s  15.00 iters/s
+
+running (0m44.0s), 63/65 VUs, 589 complete and 0 interrupted iterations
+carga_bonus   [  73% ] 63/65 VUs  0m43.8s/1m0s  15.00 iters/s
+
+running (0m45.0s), 52/65 VUs, 615 complete and 0 interrupted iterations
+carga_bonus   [  75% ] 52/65 VUs  0m44.8s/1m0s  15.00 iters/s
+
+running (0m46.0s), 64/65 VUs, 618 complete and 0 interrupted iterations
+carga_bonus   [  76% ] 64/65 VUs  0m45.8s/1m0s  15.00 iters/s
+
+running (0m47.0s), 54/65 VUs, 643 complete and 0 interrupted iterations
+carga_bonus   [  78% ] 54/65 VUs  0m46.8s/1m0s  15.00 iters/s
+
+running (0m48.0s), 57/65 VUs, 655 complete and 0 interrupted iterations
+carga_bonus   [  80% ] 57/65 VUs  0m47.8s/1m0s  15.00 iters/s
+
+running (0m49.0s), 60/65 VUs, 667 complete and 0 interrupted iterations
+carga_bonus   [  81% ] 60/65 VUs  0m48.8s/1m0s  15.00 iters/s
+
+running (0m50.0s), 52/65 VUs, 690 complete and 0 interrupted iterations
+carga_bonus   [  83% ] 52/65 VUs  0m49.8s/1m0s  15.00 iters/s
+
+running (0m51.0s), 64/65 VUs, 693 complete and 0 interrupted iterations
+carga_bonus   [  85% ] 64/65 VUs  0m50.8s/1m0s  15.00 iters/s
+
+running (0m52.0s), 52/65 VUs, 720 complete and 0 interrupted iterations
+carga_bonus   [  86% ] 52/65 VUs  0m51.8s/1m0s  15.00 iters/s
+
+running (0m53.0s), 59/65 VUs, 728 complete and 0 interrupted iterations
+carga_bonus   [  88% ] 59/65 VUs  0m52.8s/1m0s  15.00 iters/s
+
+running (0m54.0s), 58/65 VUs, 744 complete and 0 interrupted iterations
+carga_bonus   [  90% ] 58/65 VUs  0m53.8s/1m0s  15.00 iters/s
+
+running (0m55.0s), 53/65 VUs, 764 complete and 0 interrupted iterations
+carga_bonus   [  91% ] 53/65 VUs  0m54.8s/1m0s  15.00 iters/s
+
+running (0m56.0s), 64/65 VUs, 768 complete and 0 interrupted iterations
+carga_bonus   [  93% ] 64/65 VUs  0m55.8s/1m0s  15.00 iters/s
+
+running (0m57.0s), 52/65 VUs, 795 complete and 0 interrupted iterations
+carga_bonus   [  95% ] 52/65 VUs  0m56.8s/1m0s  15.00 iters/s
+
+running (0m58.0s), 61/65 VUs, 801 complete and 0 interrupted iterations
+carga_bonus   [  96% ] 61/65 VUs  0m57.8s/1m0s  15.00 iters/s
+
+running (0m59.0s), 56/65 VUs, 821 complete and 0 interrupted iterations
+carga_bonus   [  98% ] 56/65 VUs  0m58.8s/1m0s  15.00 iters/s
+
+running (1m00.0s), 55/65 VUs, 837 complete and 0 interrupted iterations
+carga_bonus   [ 100% ] 55/65 VUs  0m59.8s/1m0s  15.00 iters/s
+
+running (1m01.0s), 52/65 VUs, 844 complete and 0 interrupted iterations
+carga_bonus ↓ [ 100% ] 59/65 VUs  1m0s  15.00 iters/s
+
+running (1m02.0s), 24/65 VUs, 872 complete and 0 interrupted iterations
+carga_bonus ↓ [ 100% ] 59/65 VUs  1m0s  15.00 iters/s
+
+running (1m03.0s), 17/65 VUs, 879 complete and 0 interrupted iterations
+carga_bonus ↓ [ 100% ] 59/65 VUs  1m0s  15.00 iters/s
+
+running (1m04.0s), 08/65 VUs, 888 complete and 0 interrupted iterations
+carga_bonus ↓ [ 100% ] 59/65 VUs  1m0s  15.00 iters/s
+
+
+  █ THRESHOLDS 
+
+    http_req_duration{endpoint:GET /categories}
+    ✓ 'avg<=400' avg=574.33µs
+
+    http_req_duration{endpoint:GET /orders}
+    ✓ 'avg<=400' avg=52.35ms
+
+    http_req_duration{endpoint:GET /products}
+    ✗ 'avg<=400' avg=1.63s
+
+    http_req_duration{endpoint:GET /products/{id}}
+    ✓ 'avg<=400' avg=1.07ms
+
+    http_req_duration{endpoint:GET /search/products}
+    ✗ 'avg<=400' avg=1.96s
+
+    http_req_duration{endpoint:POST /cart/items}
+    ✓ 'avg<=400' avg=1.32ms
+
+    http_req_duration{endpoint:POST /orders}
+    ✓ 'avg<=400' avg=52.2ms
+
+    http_req_failed{endpoint:GET /categories}
+    ✓ 'rate<=0.01' rate=0.00%
+
+    http_req_failed{endpoint:GET /orders}
+    ✗ 'rate<=0.01' rate=53.57%
+
+    http_req_failed{endpoint:GET /products}
+    ✓ 'rate<=0.01' rate=0.00%
+
+    http_req_failed{endpoint:GET /products/{id}}
+    ✓ 'rate<=0.01' rate=0.00%
+
+    http_req_failed{endpoint:GET /search/products}
+    ✓ 'rate<=0.01' rate=0.00%
+
+    http_req_failed{endpoint:POST /cart/items}
+    ✓ 'rate<=0.01' rate=0.00%
+
+    http_req_failed{endpoint:POST /orders}
+    ✗ 'rate<=0.01' rate=90.62%
+
+
+  █ TOTAL RESULTS 
+
+    checks_total.......: 6272   97.223045/s
+    checks_succeeded...: 79.40% 4980 out of 6272
+    checks_failed......: 20.59% 1292 out of 6272
+
+    ✓ GET /categories respondeu com sucesso
+    ✓ GET /products/{id} respondeu com sucesso
+    ✓ GET /products respondeu com sucesso
+    ✓ GET /search/products respondeu com sucesso
+    ✓ POST /cart/items respondeu com sucesso
+    ✗ POST /orders respondeu com sucesso
+      ↳  9% — ✓ 84 / ✗ 812
+    ✗ GET /orders respondeu com sucesso
+      ↳  46% — ✓ 416 / ✗ 480
+
+    HTTP
+    http_req_duration.....................: avg=522.12ms min=0s       med=50.99ms  max=2.54s   p(90)=2s      p(95)=2.5s   
+      { endpoint:GET /categories }........: avg=574.33µs min=0s       med=263.4µs  max=20.54ms p(90)=1.02ms  p(95)=1.3ms  
+      { endpoint:GET /orders }............: avg=52.35ms  min=49.43ms  med=51.53ms  max=88.23ms p(90)=53.74ms p(95)=56.98ms
+      { endpoint:GET /products }..........: avg=1.63s    min=199.19ms med=842.62ms max=2.54s   p(90)=2.5s    p(95)=2.5s   
+      { endpoint:GET /products/{id} }.....: avg=1.07ms   min=0s       med=731.7µs  max=28.12ms p(90)=1.66ms  p(95)=3.4ms  
+      { endpoint:GET /search/products }...: avg=1.96s    min=52.87ms  med=2s       max=2.04s   p(90)=2s      p(95)=2.01s  
+      { endpoint:POST /cart/items }.......: avg=1.32ms   min=0s       med=1.02ms   max=32.5ms  p(90)=2ms     p(95)=2.54ms 
+      { endpoint:POST /orders }...........: avg=52.2ms   min=49.63ms  med=51.55ms  max=97.79ms p(90)=53.38ms p(95)=56.2ms 
+      { expected_response:true }..........: avg=641.66ms min=0s       med=1.99ms   max=2.54s   p(90)=2.01s   p(95)=2.5s   
+    http_req_failed.......................: 20.27% 1292 out of 6371
+      { endpoint:GET /categories }........: 0.00%  0 out of 896
+      { endpoint:GET /orders }............: 53.57% 480 out of 896
+      { endpoint:GET /products }..........: 0.00%  0 out of 896
+      { endpoint:GET /products/{id} }.....: 0.00%  0 out of 896
+      { endpoint:GET /search/products }...: 0.00%  0 out of 896
+      { endpoint:POST /cart/items }.......: 0.00%  0 out of 896
+      { endpoint:POST /orders }...........: 90.62% 812 out of 896
+    http_reqs.............................: 6371   98.757656/s
+
+    EXECUTION
+    dropped_iterations....................: 5      0.077506/s
+    iteration_duration....................: avg=3.71s    min=363.41ms med=2.95s    max=4.68s   p(90)=4.61s   p(95)=4.62s  
+    iterations............................: 896    13.889006/s
+    vus...................................: 8      min=8            max=65
+    vus_max...............................: 65     min=60           max=65
+
+    NETWORK
+    data_received.........................: 12 MB  192 kB/s
+    data_sent.............................: 1.3 MB 20 kB/s
+
+
+
+
+running (1m04.5s), 00/65 VUs, 896 complete and 0 interrupted iterations
+carga_bonus ✓ [ 100% ] 00/65 VUs  1m0s  15.00 iters/s
+time="2026-12-13T09:23:12-03:00" level=error msg="thresholds on metrics 'http_req_duration{endpoint:GET /products}, http_req_duration{endpoint:GET /search/products}, http_req_failed{endpoint:GET /orders}, http_req_failed{endpoint:POST /orders}' have been crossed"

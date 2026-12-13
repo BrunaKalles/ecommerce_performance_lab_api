@@ -1,0 +1,353 @@
+
+[
+  {
+    "name": "Café Especial Torrado 500g",
+    "description": "Café torrado e moído de torra média",
+    "categoryId": "cat-001",
+    "price": 28.90,
+    "stock": 45
+  },
+  {
+    "name": "Açúcar Cristal 1kg",
+    "description": "Açúcar cristal tradicional para uso diário",
+    "categoryId": "cat-001",
+    "price": 5.49,
+    "stock": 120
+  },
+  {
+    "name": "Arroz Branco Tipo 1 5kg",
+    "description": "Arroz branco selecionado tipo 1",
+    "categoryId": "cat-001",
+    "price": 24.90,
+    "stock": 80
+  },
+  {
+    "name": "Feijão Preto Premium 1kg",
+    "description": "Feijão preto selecionado de alta qualidade",
+    "categoryId": "cat-001",
+    "price": 8.79,
+    "stock": 65
+  },
+  {
+    "name": "Farinha de Trigo Especial 1kg",
+    "description": "Farinha de trigo enriquecida com ferro e ácido fólico",
+    "categoryId": "cat-001",
+    "price": 6.29,
+    "stock": 90
+  },
+  {
+    "name": "Macarrão Espaguete 500g",
+    "description": "Massa alimentícia de sêmola de trigo",
+    "categoryId": "cat-001",
+    "price": 4.99,
+    "stock": 110
+  },
+  {
+    "name": "Óleo de Soja 900ml",
+    "description": "Óleo vegetal refinado para preparo de alimentos",
+    "categoryId": "cat-001",
+    "price": 7.89,
+    "stock": 75
+  },
+  {
+    "name": "Molho de Tomate Tradicional 340g",
+    "description": "Molho de tomate pronto para consumo",
+    "categoryId": "cat-001",
+    "price": 3.49,
+    "stock": 140
+  },
+  {
+    "name": "Leite Integral UHT 1L",
+    "description": "Leite integral longa vida",
+    "categoryId": "cat-001",
+    "price": 5.69,
+    "stock": 95
+  },
+  {
+    "name": "Biscoito de Chocolate 140g",
+    "description": "Biscoito crocante com gotas de chocolate",
+    "categoryId": "cat-002",
+    "price": 6.99,
+    "stock": 55
+  },
+  {
+    "name": "Refrigerante Cola 2L",
+    "description": "Bebida gaseificada sabor cola",
+    "categoryId": "cat-003",
+    "price": 9.49,
+    "stock": 70
+  },
+  {
+    "name": "Suco de Uva Integral 1L",
+    "description": "Suco integral de uva sem adição de açúcar",
+    "categoryId": "cat-003",
+    "price": 12.90,
+    "stock": 38
+  },
+  {
+    "name": "Água Mineral Sem Gás 500ml",
+    "description": "Água mineral natural sem gás",
+    "categoryId": "cat-003",
+    "price": 2.50,
+    "stock": 200
+  },
+  {
+    "name": "Chá Verde Caixa 20 Sachês",
+    "description": "Chá verde em sachês individuais",
+    "categoryId": "cat-003",
+    "price": 8.90,
+    "stock": 42
+  },
+  {
+    "name": "Energético Tropical 473ml",
+    "description": "Bebida energética com sabor tropical",
+    "categoryId": "cat-003",
+    "price": 8.49,
+    "stock": 60
+  },
+  {
+    "name": "Chocolate ao Leite 90g",
+    "description": "Barra de chocolate ao leite cremoso",
+    "categoryId": "cat-002",
+    "price": 7.99,
+    "stock": 85
+  },
+  {
+    "name": "Bala de Gelatina Frutas 100g",
+    "description": "Balas macias de gelatina com sabores de frutas",
+    "categoryId": "cat-002",
+    "price": 5.90,
+    "stock": 100
+  },
+  {
+    "name": "Batata Chips Original 120g",
+    "description": "Batata frita crocante sabor original",
+    "categoryId": "cat-002",
+    "price": 10.49,
+    "stock": 48
+  },
+  {
+    "name": "Amendoim Torrado 150g",
+    "description": "Amendoim torrado e levemente salgado",
+    "categoryId": "cat-002",
+    "price": 6.50,
+    "stock": 72
+  },
+  {
+    "name": "Granola Tradicional 250g",
+    "description": "Mistura de cereais, aveia e frutas secas",
+    "categoryId": "cat-002",
+    "price": 13.90,
+    "stock": 32
+  },
+  {
+    "name": "Detergente Neutro 500ml",
+    "description": "Detergente líquido para lavagem de louças",
+    "categoryId": "cat-004",
+    "price": 2.99,
+    "stock": 150
+  },
+  {
+    "name": "Desinfetante Lavanda 2L",
+    "description": "Desinfetante perfumado para limpeza doméstica",
+    "categoryId": "cat-004",
+    "price": 8.90,
+    "stock": 68
+  },
+  {
+    "name": "Água Sanitária 1L",
+    "description": "Produto indicado para limpeza e desinfecção",
+    "categoryId": "cat-004",
+    "price": 4.29,
+    "stock": 90
+  },
+  {
+    "name": "Sabão em Pó 800g",
+    "description": "Sabão em pó para lavagem de roupas",
+    "categoryId": "cat-004",
+    "price": 12.49,
+    "stock": 57
+  },
+  {
+    "name": "Amaciante Concentrado 1L",
+    "description": "Amaciante concentrado com fragrância floral",
+    "categoryId": "cat-004",
+    "price": 14.90,
+    "stock": 40
+  },
+  {
+    "name": "Esponja Multiuso 3 Unidades",
+    "description": "Esponjas para limpeza de utensílios e superfícies",
+    "categoryId": "cat-004",
+    "price": 4.50,
+    "stock": 130
+  },
+  {
+    "name": "Papel Higiênico Folha Dupla 12 Rolos",
+    "description": "Papel higiênico macio com folha dupla",
+    "categoryId": "cat-005",
+    "price": 19.90,
+    "stock": 75
+  },
+  {
+    "name": "Creme Dental Menta 90g",
+    "description": "Creme dental com flúor e sabor refrescante",
+    "categoryId": "cat-005",
+    "price": 5.99,
+    "stock": 88
+  },
+  {
+    "name": "Shampoo Hidratante 350ml",
+    "description": "Shampoo para hidratação e limpeza dos cabelos",
+    "categoryId": "cat-005",
+    "price": 16.90,
+    "stock": 35
+  },
+  {
+    "name": "Condicionador Nutritivo 350ml",
+    "description": "Condicionador para maciez e nutrição capilar",
+    "categoryId": "cat-005",
+    "price": 17.50,
+    "stock": 29
+  },
+  {
+    "name": "Sabonete Erva Doce 90g",
+    "description": "Sabonete corporal com fragrância de erva doce",
+    "categoryId": "cat-005",
+    "price": 3.49,
+    "stock": 115
+  },
+  {
+    "name": "Desodorante Aerosol 150ml",
+    "description": "Desodorante antitranspirante de uso diário",
+    "categoryId": "cat-005",
+    "price": 13.90,
+    "stock": 50
+  },
+  {
+    "name": "Pão de Forma Integral 450g",
+    "description": "Pão integral fatiado com grãos selecionados",
+    "categoryId": "cat-006",
+    "price": 9.90,
+    "stock": 25
+  },
+  {
+    "name": "Queijo Mussarela Fatiado 200g",
+    "description": "Queijo mussarela fatiado e embalado",
+    "categoryId": "cat-006",
+    "price": 12.90,
+    "stock": 33
+  },
+  {
+    "name": "Presunto Cozido 200g",
+    "description": "Presunto cozido fatiado",
+    "categoryId": "cat-006",
+    "price": 10.90,
+    "stock": 27
+  },
+  {
+    "name": "Iogurte Natural 170g",
+    "description": "Iogurte natural integral",
+    "categoryId": "cat-006",
+    "price": 4.79,
+    "stock": 44
+  },
+  {
+    "name": "Manteiga com Sal 200g",
+    "description": "Manteiga cremosa com sal",
+    "categoryId": "cat-006",
+    "price": 11.90,
+    "stock": 31
+  },
+  {
+    "name": "Pizza Congelada Calabresa 460g",
+    "description": "Pizza congelada com cobertura de calabresa",
+    "categoryId": "cat-007",
+    "price": 22.90,
+    "stock": 18
+  },
+  {
+    "name": "Hambúrguer Bovino Congelado 672g",
+    "description": "Hambúrguer de carne bovina em embalagem com oito unidades",
+    "categoryId": "cat-007",
+    "price": 25.90,
+    "stock": 22
+  },
+  {
+    "name": "Batata Palito Congelada 1kg",
+    "description": "Batata pré-frita congelada para preparo no forno ou fritadeira",
+    "categoryId": "cat-007",
+    "price": 18.90,
+    "stock": 26
+  },
+  {
+    "name": "Sorvete de Chocolate 1,5L",
+    "description": "Sorvete cremoso sabor chocolate",
+    "categoryId": "cat-007",
+    "price": 24.90,
+    "stock": 15
+  },
+  {
+    "name": "Peito de Frango Congelado 1kg",
+    "description": "Filé de peito de frango congelado",
+    "categoryId": "cat-007",
+    "price": 21.90,
+    "stock": 36
+  },
+  {
+    "name": "Lâmpada LED 12W",
+    "description": "Lâmpada LED branca bivolt para ambientes internos",
+    "categoryId": "cat-008",
+    "price": 9.90,
+    "stock": 64
+  },
+  {
+    "name": "Pilha Alcalina AA 4 Unidades",
+    "description": "Pilha alcalina de longa duração tamanho AA",
+    "categoryId": "cat-008",
+    "price": 14.90,
+    "stock": 41
+  },
+  {
+    "name": "Extensão Elétrica 3 Tomadas",
+    "description": "Extensão elétrica com três tomadas e cabo de 1,5 metro",
+    "categoryId": "cat-008",
+    "price": 22.90,
+    "stock": 19
+  },
+  {
+    "name": "Copo de Vidro 300ml",
+    "description": "Copo de vidro transparente para bebidas",
+    "categoryId": "cat-009",
+    "price": 6.90,
+    "stock": 58
+  },
+  {
+    "name": "Pote Plástico Hermético 1L",
+    "description": "Recipiente plástico com tampa para armazenamento",
+    "categoryId": "cat-009",
+    "price": 12.90,
+    "stock": 37
+  },
+  {
+    "name": "Frigideira Antiaderente 24cm",
+    "description": "Frigideira antiaderente com cabo ergonômico",
+    "categoryId": "cat-009",
+    "price": 49.90,
+    "stock": 12
+  },
+  {
+    "name": "Ração para Gatos Adultos 1kg",
+    "description": "Alimento seco completo para gatos adultos",
+    "categoryId": "cat-010",
+    "price": 22.90,
+    "stock": 30
+  },
+  {
+    "name": "Ração para Cães Adultos 2kg",
+    "description": "Alimento seco balanceado para cães adultos",
+    "categoryId": "cat-010",
+    "price": 34.90,
+    "stock": 24
+  }
+]

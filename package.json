@@ -3,7 +3,27 @@
   "version": "1.0.0",
   "description": "API didática em memória para testes de performance com k6 e JMeter",
   "main": "src/server.js",
-  "scripts": {"start":"node src/server.js", "dev":"nodemon src/server.js", "test":"jest --runInBand"},
-  "dependencies": {"bcryptjs":"^2.4.3", "express":"^4.21.2", "jsonwebtoken":"^9.0.2", "swagger-ui-express":"^5.0.1"},
-  "devDependencies": {"jest":"^29.7.0", "nodemon":"^3.1.9", "supertest":"^7.0.0"}
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js",
+    "test": "jest --runInBand",
+    "perf:basico": "k6 run tests/k6/test.js",
+    "perf:aberto": "k6 run tests/k6/test-modelo-aberto01.js",
+    "perf:fechado": "k6 run tests/k6/test-modelo-fechado.js",
+    "perf:rampup": "k6 run tests/k6/test-rampup-rampdown.js",
+    "perf:bonus": "k6 run --out web-dashboard=export=reports/web-dashboard-bonus.html tests/k6/test-bonus-slo.js",
+    "perf:all": "npm run perf:basico && npm run perf:aberto && npm run perf:fechado && npm run perf:rampup",
+    "test:all": "npm test && npm run perf:all"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "express": "^4.21.2",
+    "jsonwebtoken": "^9.0.2",
+    "swagger-ui-express": "^5.0.1"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "nodemon": "^3.1.9",
+    "supertest": "^7.0.0"
+  }
 }
