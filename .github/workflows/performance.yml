@@ -43,19 +43,19 @@ jobs:
 
       - name: k6 - Teste básico
         if: always()
-        run: k6 run --out web-dashboard=export=reports/ci/dashboard-basico.html tests/k6/test.js | tee reports/ci/saida-basico.txt; exit ${PIPESTATUS[0]}
+        run: k6 run --out "web-dashboard=period=1s&export=reports/ci/dashboard-basico.html" tests/k6/test.js | tee reports/ci/saida-basico.txt; exit ${PIPESTATUS[0]}
 
       - name: k6 - Modelo aberto
         if: always()
-        run: k6 run --out web-dashboard=export=reports/ci/dashboard-aberto.html tests/k6/test-modelo-aberto01.js | tee reports/ci/saida-aberto.txt; exit ${PIPESTATUS[0]}
+        run: k6 run --out "web-dashboard=period=1s&export=reports/ci/dashboard-aberto.html" tests/k6/test-modelo-aberto01.js | tee reports/ci/saida-aberto.txt; exit ${PIPESTATUS[0]}
 
       - name: k6 - Modelo fechado
         if: always()
-        run: k6 run --out web-dashboard=export=reports/ci/dashboard-fechado.html tests/k6/test-modelo-fechado.js | tee reports/ci/saida-fechado.txt; exit ${PIPESTATUS[0]}
+        run: k6 run --out "web-dashboard=period=1s&export=reports/ci/dashboard-fechado.html" tests/k6/test-modelo-fechado.js | tee reports/ci/saida-fechado.txt; exit ${PIPESTATUS[0]}
 
       - name: k6 - Ramp-up / Ramp-down
         if: always()
-        run: k6 run --out web-dashboard=export=reports/ci/dashboard-rampup.html tests/k6/test-rampup-rampdown.js | tee reports/ci/saida-rampup.txt; exit ${PIPESTATUS[0]}
+        run: k6 run --out "web-dashboard=period=1s&export=reports/ci/dashboard-rampup.html" tests/k6/test-rampup-rampdown.js | tee reports/ci/saida-rampup.txt; exit ${PIPESTATUS[0]}
 
       # O teste bônus é feito para ultrapassar os thresholds (encontra os endpoints fora do SLO),
       # por isso o k6 termina com erro e este passo não deve reprovar o workflow.
