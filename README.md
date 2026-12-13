@@ -93,7 +93,7 @@ Para gerar o web dashboard do k6 em HTML de qualquer script: `k6 run --out web-d
 
 ### Execução no CI (GitHub Actions)
 
-Não é preciso instalar nada para ver os testes rodando: o workflow [.github/workflows/performance.yml](.github/workflows/performance.yml) executa a cada push na `main` e em pull requests. Ele instala as dependências, roda os testes Jest, sobe a API, instala o k6 e executa todos os scripts de performance.
+Não é preciso instalar nada para ver os testes rodando: o workflow [.github/workflows/performance.yml](.github/workflows/performance.yml) executa a cada push na `main` e em pull requests. Ele instala as dependências, sobe a API, instala o k6 e executa todos os scripts de performance.
 
 Para ver o resultado, abra a aba **Actions** do repositório e selecione a última execução de **Testes de performance (k6)**:
 
