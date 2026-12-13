@@ -24,6 +24,9 @@ jobs:
       - name: Instalar dependências
         run: npm ci
 
+      - name: Testes automatizados (Jest)
+        run: npm test
+
       - name: Instalar k6
         uses: grafana/setup-k6-action@v1
 
