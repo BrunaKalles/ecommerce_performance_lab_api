@@ -1,0 +1,84 @@
+name: Testes de performance (k6)
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  performance:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+
+    steps:
+      - name: Baixar o código
+        uses: actions/checkout@v4
+
+      - name: Instalar Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+
+      - name: Instalar dependências
+        run: npm ci
+
+      - name: Testes automatizados (Jest)
+        run: npm test
+
+      - name: Instalar k6
+        uses: grafana/setup-k6-action@v1
+
+      - name: Subir a API em segundo plano
+        run: |
+          npm start > api.log 2>&1 &
+          npx --yes wait-on --timeout 60000 http://localhost:3000/status
+
+      - name: Preparar pasta de relatórios
+        run: mkdir -p reports/ci
+
+      - name: k6 - Teste básico
+        if: always()
+        run: k6 run --out web-dashboard=export=reports/ci/dashboard-basico.html tests/k6/test.js | tee reports/ci/saida-basico.txt; exit ${PIPESTATUS[0]}
+
+      - name: k6 - Modelo aberto
+        if: always()
+        run: k6 run --out web-dashboard=export=reports/ci/dashboard-aberto.html tests/k6/test-modelo-aberto01.js | tee reports/ci/saida-aberto.txt; exit ${PIPESTATUS[0]}
+
+      - name: k6 - Modelo fechado
+        if: always()
+        run: k6 run --out web-dashboard=export=reports/ci/dashboard-fechado.html tests/k6/test-modelo-fechado.js | tee reports/ci/saida-fechado.txt; exit ${PIPESTATUS[0]}
+
+      - name: k6 - Ramp-up / Ramp-down
+        if: always()
+        run: k6 run --out web-dashboard=export=reports/ci/dashboard-rampup.html tests/k6/test-rampup-rampdown.js | tee reports/ci/saida-rampup.txt; exit ${PIPESTATUS[0]}
+
+      # O teste bônus é feito para ultrapassar os thresholds (encontra os endpoints fora do SLO),
+      # por isso o k6 termina com erro e este passo não deve reprovar o workflow.
+      - name: k6 - Bônus (endpoints fora do SLO - falha esperada)
+        if: always()
+        continue-on-error: true
+        run: k6 run --out web-dashboard=export=reports/ci/dashboard-bonus.html tests/k6/test-bonus-slo.js | tee reports/ci/saida-bonus.txt; exit ${PIPESTATUS[0]}
+
+      - name: Resumo da execução
+        if: always()
+        run: |
+          for f in reports/ci/saida-*.txt; do
+            nome=$(basename "$f" .txt | sed 's/saida-//')
+            {
+              echo "### k6 - $nome"
+              echo '```'
+              sed -n '/THRESHOLDS\|TOTAL RESULTS\|checks/,$p' "$f" | sed 's/\x1b\[[0-9;]*m//g'
+              echo '```'
+            } >> "$GITHUB_STEP_SUMMARY"
+          done
+
+      - name: Publicar relatórios
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: relatorios-k6
+          path: |
+            reports/ci/
+            api.log

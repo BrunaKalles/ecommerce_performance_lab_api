@@ -91,6 +91,17 @@ A URL da API e as credenciais do admin podem ser alteradas por variáveis de amb
 
 Para gerar o web dashboard do k6 em HTML de qualquer script: `k6 run --out web-dashboard=export=reports/k6/dashboard.html tests/k6/<script>.js`. Durante a execução, o dashboard também pode ser acompanhado ao vivo em `http://127.0.0.1:5665`.
 
+### Execução no CI (GitHub Actions)
+
+Não é preciso instalar nada para ver os testes rodando: o workflow [.github/workflows/performance.yml](.github/workflows/performance.yml) executa a cada push na `main` e em pull requests. Ele instala as dependências, roda os testes Jest, sobe a API, instala o k6 e executa todos os scripts de performance.
+
+Para ver o resultado, abra a aba **Actions** do repositório e selecione a última execução de **Testes de performance (k6)**:
+
+- o **Summary** mostra os thresholds e as métricas de cada script;
+- o artefato **relatorios-k6** traz o web dashboard HTML e a saída do terminal de cada teste.
+
+O passo do teste bônus aparece com aviso porque **falha de propósito**: ele ultrapassa os thresholds para identificar os endpoints fora do SLO. Quem tem permissão de escrita no repositório também pode disparar o workflow manualmente pelo botão **Run workflow**.
+
 ### Estrutura dos testes de performance
 
 ```
